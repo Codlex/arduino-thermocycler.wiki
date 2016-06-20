@@ -13,5 +13,8 @@
  * Real time finish
  * Switch baths on time
  * Stop when finished
-
+* Logging
+ * Put meaningful logs
+ * Log to file on sdcard
+ * Log to analytics over GSM
 
