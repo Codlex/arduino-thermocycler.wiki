@@ -1,5 +1,3 @@
-# Features
-
 * Screen
 * Cold bath
  * Temperature regulation
