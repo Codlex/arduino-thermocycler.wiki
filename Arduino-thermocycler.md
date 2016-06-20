@@ -1,5 +1,3 @@
-# Arduino thermocycler
-
 Arduino thermocycler is machine used for testing material behaviors under temperature changes. 
 
 Arduino thermocycler consists of two baths, cold and hot bath.
