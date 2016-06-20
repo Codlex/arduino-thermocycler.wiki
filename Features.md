@@ -2,8 +2,8 @@
 
 * Screen
 * Cold bath
-** Temperature regulation
-** Level regulation
+ * Temperature regulation
+ * Level regulation
 * Hot bath
 ** Temperature regulation
 ** Level regulation
